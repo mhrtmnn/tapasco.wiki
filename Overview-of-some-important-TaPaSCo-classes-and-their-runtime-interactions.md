@@ -3,7 +3,7 @@
 The following graphic show some of the most important classes as well as their runtime interactions for the example of a **HighLevel-Synthesis** job.
 
 ***
-![Tapasco Class Diagram](../blob/feature/classDiagramWiki/misc/wiki/ClassDiagram.pdf?raw=true)
+![Tapasco Class Diagram](../blob/feature/classDiagramWiki/misc/wiki/ClassDiagram.png?raw=true)
 
 
 # Description of Steps
